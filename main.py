@@ -5,7 +5,7 @@ from telegram import Update, ChatPermissions
 from telegram.ext import ApplicationBuilder, ContextTypes, CommandHandler, MessageHandler, filters
 
 # --- কনফিগারেশন ---
-BOT_TOKEN = "8246453395:AAED0WNd5ZgAT2bXUKocgMtHSM25XmxRApc"
+BOT_TOKEN =
 # তোর গ্রুপ বা চ্যানেলের নাম
 GROUP_NAME = "Mirzapur Cyber Venom (MCV)"
 
